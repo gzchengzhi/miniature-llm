@@ -262,7 +262,8 @@ If you use this code in academic work, please cite:
 
 Cheng, Z. (2026). The Principles of Large Language Models and Their
 Construction: A Comparative Study Based on Linguistics and Cognitive
-Psychology.
+Psychology. Scientific Research Publishing. December. DOI: 10.4236/9798895073262.
+ISBN: 979-8-89507-476-3
 
 License
 This project is released under the MIT License. You are free to use, modify,
